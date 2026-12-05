@@ -968,7 +968,7 @@ a.btn-voucher {
 }
 
 .monthly__heading {
-  color: var(--color-accent);
+  color: var(--color-pri);
   font-size: 4rem;
   margin: 0 0 1rem 0;        /* bottom margin for spacing */
   text-align: center;        /* center the heading */
